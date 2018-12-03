@@ -1,5 +1,5 @@
 ## Descrição
-Esta controller corresponde as ações para views de eventos, controlando somente a exibição de cada evento individual e a lista geral de eventos.
+Responsável por reter e atualizar todos os dados do robô, tais como sua posição, yaw, entre outros.
 
 ## Variáveis
 ```python
@@ -79,7 +79,7 @@ params(hash):                        # Hash para parametros que guiaram o robô
 <details><summary><b>set_params(key, value) => nil</b></summary>
 
 <b>Descrição:</b><br/>
-&emsp;Altera o valor do hash params, definindo o valor dos parametros.
+&emsp;Altera o valor do hash params.
 
 <b>Ambiente:</b><br/>
 &emsp;
