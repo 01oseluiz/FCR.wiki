@@ -67,7 +67,7 @@ arr_nodes[node]:                            # Array contendo todos os nós, onde
 &emsp;
 
 <b>Entradas:</b><br/>
-&emsp;1-> n_grapho(int):
+&emsp;1-> n_grapho(int):  
 &emsp;&emsp; número do nó no grafo.
 
 <b>Saidas:</b><br/>
@@ -84,13 +84,13 @@ arr_nodes[node]:                            # Array contendo todos os nós, onde
 &emsp;
 
 <b>Entradas:</b><br/>
-&emsp;1-> (p_x, p_y) (tupla):
-&emsp;&emsp;cordenadas x e y do ponto.
-&emsp;2-> edges (Array[Array[float]]):
-&emsp;&emsp;pontos que formam a área do nó.
+&emsp;1-> (p_x, p_y) (tupla):  
+&emsp;&emsp;cordenadas x e y do ponto.  
+&emsp;2-> edges (Array[Array[float]]):  
+&emsp;&emsp;pontos que formam a área do nó.  
 
 <b>Saidas:</b><br/>
-&emsp;
+&emsp;verdadeiro se o ponto esta dentro da área.
 
 </details>
 
@@ -103,7 +103,7 @@ arr_nodes[node]:                            # Array contendo todos os nós, onde
 &emsp;
 
 <b>Entradas:</b><br/>
-&emsp;1-> final_node (int):
+&emsp;1-> final_node (int):  
 &emsp;&emsp;número correspondente ao nó final
 
 <b>Saidas:</b><br/>
@@ -136,14 +136,14 @@ arr_nodes[node]:                            # Array contendo todos os nós, onde
 &emsp;
 
 <b>Entradas:</b><br/>
-&emsp;1-> graph(hash):
-&emsp;&emsp;grafo em formato de hash, onde a chave é o numero do nó e o valor e o conjunto de nós ligados.
-&emsp;2-> start(int):
-&emsp;&emsp;número do nó inicial
-&emsp;3-> end(int):
-&emsp;&emsp;número do nó final
+&emsp;1-> graph(hash):  
+&emsp;&emsp;grafo em formato de hash, onde a chave é o numero do nó e o valor e o conjunto de nós ligados.  
+&emsp;2-> start(int):  
+&emsp;&emsp;número do nó inicial  
+&emsp;3-> end(int):  
+&emsp;&emsp;número do nó final  
 &emsp;4-> path(Array):
-&emsp;&emsp;nós que deseja-se obrigatóriamente visitar no meio da rota
+&emsp;&emsp;nós que deseja-se obrigatóriamente visitar no meio da rota  
 
 <b>Saidas:</b><br/>
 &emsp;
