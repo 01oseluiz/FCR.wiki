@@ -9,7 +9,7 @@ back_min (float)                     # menor distância do sonar back
 back_min_ang (float)                 # ângulo
 hokuyo_min (float)                   # menor distância do scan
 hokuyo_min_ang (float)               # ângulo
-hokuyo_ranges (Array)                # todos os ranges do scan
+hokuyo_ranges (Array[float])         # todos os ranges do scan
 hokuyo_ang_inc (float)               # ângulo de incremento
 abs_position_x (float)               # posição absoluta em x
 abs_position_y (float)               # posição absoluta em y
