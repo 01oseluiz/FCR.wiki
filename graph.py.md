@@ -142,7 +142,7 @@ arr_nodes[node]:                            # Array contendo todos os nós, onde
 &emsp;&emsp;número do nó inicial  
 &emsp;3-> end(int):  
 &emsp;&emsp;número do nó final  
-&emsp;4-> path(Array):
+&emsp;4-> path(Array):  
 &emsp;&emsp;nós que deseja-se obrigatóriamente visitar no meio da rota  
 
 <b>Saidas:</b><br/>
