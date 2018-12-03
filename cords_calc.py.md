@@ -71,7 +71,7 @@ se o ponto está dentro da área de colisão do robô.
 &emsp;&emsp;posição em x  
 &emsp;2-> p_y(float):  
 &emsp;&emsp;posição em y  
-&emsp;3-> range_x(float):
+&emsp;3-> range_x(float):  
 &emsp;&emsp;distância em x  
 &emsp;4-> range_y(float):  
 &emsp;&emsp;distância em y  
@@ -91,9 +91,9 @@ se o ponto está dentro da área de colisão do robô.
 
 <b>Entradas:</b><br/>
 &emsp;1-> (p1_x, p1_y)(Tupla):  
-&emsp;&emsp;coordenadas x e y do ponto 1
+&emsp;&emsp;coordenadas x e y do ponto 1  
 &emsp;2-> (p2_x, p2_y)(Tupla):  
-&emsp;&emsp;coordenadas x e y do ponto 2
+&emsp;&emsp;coordenadas x e y do ponto 2  
 
 <b>Saidas:</b><br/>
 &emsp;distância em linha reta entre dois pontos
@@ -112,11 +112,11 @@ se o ponto está dentro da área de colisão do robô.
 &emsp;
 
 <b>Saidas:</b><br/>
-&emsp;Hash no formato:
-&emsp;&emsp;rel_positions:
-&emsp;&emsp;&emsp;- sonar_front_x
-&emsp;&emsp;&emsp;- sonar_front_y
-&emsp;&emsp;&emsp;- laser_x
-&emsp;&emsp;&emsp;- laser_y
+&emsp;Hash no formato:  
+&emsp;&emsp;rel_positions:  
+&emsp;&emsp;&emsp;- sonar_front_x  
+&emsp;&emsp;&emsp;- sonar_front_y  
+&emsp;&emsp;&emsp;- laser_x  
+&emsp;&emsp;&emsp;- laser_y  
 
 </details>
