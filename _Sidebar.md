@@ -1,4 +1,5 @@
-**[Home](home)**   
+**[Home](home)**  
+**[Pseudo Códigos](Pseudo-Códigos)** 
 **&emsp; [main.py](main.py)**  
 **&emsp; [cords_calc.py](cords_calc.py)**  
 **&emsp; [data.py](data.py)**  
