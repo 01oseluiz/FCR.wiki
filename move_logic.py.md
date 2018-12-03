@@ -1,5 +1,6 @@
 ## Descrição
-Esta controller corresponde as ações para views de eventos, controlando somente a exibição de cada evento individual e a lista geral de eventos.
+Responsável por realizar a lógica de movimentação do robô.  
+Este modulo também é responsável por calcular o ponto intermediário para alcançar o ponto final, uma vez que esta função também faz parte da lógica de movimentação, assim como descrito no pseudo-código.
 
 ## Variáveis
 ```python
