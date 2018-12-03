@@ -3,7 +3,7 @@ Esta controller corresponde as ações para views de eventos, controlando soment
 
 ## Variáveis
 ```python
-pub         # Publisher que escreve no nó do ros 'cmd_vel', alterando a velocidade do robô
+pub(geometry_msgs.msg.Twist)         # Publisher que escreve no nó do ros 'cmd_vel', alterando a velocidade do robô
 ```
 
 ## Métodos
