@@ -1,11 +1,13 @@
 ## Descrição
-Este é um script responsável por facilitar a criação dos nós do mapa topológico.
+Este é um script responsável por facilitar a criação dos nós do mapa topológico.  
+Este script não é um modulo, ele funciona idependente dos demais e possui um único objetivo de criar o arquivo contendo os nós do mapa topológico.  
+Abaixo segue como utiliza-lo.
 
 ## Como Usar
-1º Defina onde sera salvo o arquivo, e lembre-se de colocar o endereço completo (text/grafo.txt)
+1º Defina onde sera salvo o arquivo no linha 31, e lembre-se de colocar o endereço completo, padrão:(text/grafo.txt)
 2º Rode o set_graph.py
-3º Diga o numero do novo nó
-4º Diga os numeros dos nós adjacentes, separados por espaço
+3º Diga o número do novo nó
+4º Diga os numeros dos nós adjacentes, separados por um único espaço
 5º Mova o robô pelo contorno do quadrante retornando para o mesmo local de partida
 6º O nó será salvo
 7º Repita do 3º passo em diante ou pressione Ctrl + C para sair
